@@ -1,8 +1,8 @@
-Line Following Robot
+##Line Following Robot
 
 A line following robot is an autonomous mobile robot that detects and follows a predefined path using infrared (IR) sensors. It is built around an Arduino UNO, which reads the sensors and decides how to steer. The UNO drives two DC gear motors through an L298N motor driver. Based on the sensor readings, the robot continuously adjusts its direction to follow a black line on a white surface.
 
-Working principle
+##Working principle
 
 Five TCRT5000 IR sensors are mounted in a row under the front of the robot. Each sensor shines infrared light on the floor and measures how much comes back.
 A white surface reflects most of the light, while a black line absorbs it. Each sensor module compares this against a threshold and outputs a digital HIGH or LOW signal.
@@ -10,7 +10,7 @@ The Arduino reads all five outputs and works out where the line is relative to t
 It then steers proportionally. If the line drifts to one side, the motor on the opposite side speeds up and the near-side motor slows down, bringing the robot back to the centre.
 If the line is lost, the robot turns toward the side where it last saw the line. It uses PWM to vary motor speed and make turns smooth.
 
-Components
+##Components
 
 Arduino UNO R3
 L298N motor driver (mini)
@@ -19,7 +19,7 @@ L298N motor driver (mini)
 9 V battery
 Chassis and jumper wires
 
-Applications
+##Applications
 
 Automated guided vehicles in factories and warehouses
 Material transport in hospitals
