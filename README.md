@@ -12,11 +12,11 @@ If the line is lost, the robot turns toward the side where it last saw the line.
 
 ->Components
 
-Arduino UNO R3
-L298N motor driver (mini)
-5 × TCRT5000 IR sensor modules
-2 × TT gear motors with wheels
-9 V battery
+Arduino UNO R3,
+L298N motor driver (mini),
+5 × TCRT5000 IR sensor modules,
+2 × TT gear motors with wheels,
+9 V battery,
 Chassis and jumper wires
 
 ->Applications
